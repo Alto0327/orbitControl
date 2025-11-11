@@ -1,7 +1,11 @@
 function setup() {
-  createCanvas(400, 400);
+  createCanvas(windowWidth,windowHeight, WEBGL)
 }
 
 function draw() {
-  background(220);
+  background(200);
+  orbitControl()
+
+  normalMaterial();
+  box(300,500,200)
 }
